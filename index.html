@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jull</title>
+  
+  <!-- Font Awesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Favicon / Logo Browser -->
+  <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/aa/42/fc/aa42fc878b4b6813ce55c1a34b8fd0ce.jpg">
+
+
+  <!-- CSS External -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Audio Element -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="lagu.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Audio Toggle Control -->
+  <button id="audio-toggle" class="audio-btn" aria-label="Toggle Audio">
+    <i class="fa-solid fa-volume-xmark" id="audio-icon"></i>
+  </button>
+
+  <!-- Animated GIF Background & Overlay -->
+  <div class="bg-wrapper">
+    <div class="bg-gif"></div>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- SPLASH SCREEN / ENTER MODAL -->
+  <div id="splash-screen" class="splash-container">
+    <div class="splash-card shiny-element">
+      <div class="splash-logo-wrapper">
+        <img src="https://i.pinimg.com/736x/a5/dd/9f/a5dd9f801adcf079b56a97c73dd5e724.jpg" alt="Logo" class="splash-logo">
+      </div>
+      <h2 class="splash-title">Private Experience</h2>
+      <div class="splash-divider-container">
+        <span class="splash-line"></span>
+        <span class="splash-tap-text">TAP ANYWHERE</span>
+        <span class="splash-line"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main id="main-content" class="main-wrapper hidden">
+    
+    <!-- Tab Navigation -->
+    <div class="swipe-indicator">
+      <button id="tab-profile" class="tab-btn active">Profil</button>
+      <button id="tab-comments" class="tab-btn">Komentar & Rating (<span id="comment-count">0</span>)</button>
+    </div>
+
+    <div class="swiper-track" id="swiper-track">
+      
+      <!-- PAGE 1: PROFILE CARD -->
+      <div class="swipe-page">
+        <div class="profile-card shiny-card">
+          
+          <!-- Top Avatar & Header -->
+          <div class="header-section">
+            <div class="avatar-wrapper">
+              <img src="https://i.pinimg.com/736x/a5/dd/9f/a5dd9f801adcf079b56a97c73dd5e724.jpg" alt="Avatar" class="avatar-img">
+            </div>
+            <h1 class="profile-name">Jull</h1>
+            <p class="profile-latin-quote">Hi Saya jull.</p>
+            
+            <div class="header-socials">
+              <a href="https://www.tiktok.com/@Jullyessir" target="_blank" class="social-icon-btn" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="https://www.youtube.com/@ytjull1250" target="_blank" class="social-icon-btn" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="https://discord.com/users/890595523315261441" target="_blank" class="social-icon-btn" title="Discord"><i class="fa-brands fa-discord"></i></a>
+            </div>
+          </div>
+
+          <!-- Discord Status Widget -->
+          <div class="discord-rpc-card shiny-element">
+            <div class="rpc-avatar-container">
+              <img src="https://i.pinimg.com/originals/6e/fa/74/6efa7450b7e9c55d5e33487f6f90f1a2.gif" alt="Status Avatar" class="rpc-avatar">
+              <span class="status-indicator"></span>
+            </div>
+            <div class="rpc-info">
+              <div class="rpc-title-row">
+                <span class="rpc-name">Jull</span>
+                <span class="badge-pro">PRO+</span>
+                <span class="crown-icon"><i class="fa-solid fa-crown"></i></span>
+              </div>
+              <div class="rpc-subtitle"></div>
+              <div class="rpc-status-text" id="rotating-quote">Thanatos Prin Atimian Dexamai</div>
+            </div>
+          </div>
+
+          <!-- Live Stats Counters -->
+          <div class="stats-bar">
+            <div class="stat-item" data-tooltip="Total Views"><i class="fa-solid fa-eye"></i> <span id="stat-views">1.2M</span></div>
+            <div class="stat-item" data-tooltip="Total Followers"><i class="fa-solid fa-user-group"></i> <span id="stat-followers">16.9K</span></div>
+            <div class="stat-item" data-tooltip="Total Likes"><i class="fa-solid fa-heart"></i> <span id="stat-likes">696.5K</span></div>
+            <div class="stat-item" data-tooltip="Total Orders"><i class="fa-solid fa-cart-shopping"></i> <span id="stat-cart">283 +</span></div>
+            <div class="stat-item" data-tooltip="Total User Online"><i class="fa-solid fa-chart-simple"></i> <span id="stat-analytics">1.01K</span></div>
+          </div>
+
+          <!-- Social Button Row -->
+          <div class="social-row-grid">
+            <a href="https://github.com/JullXxxx" target="_blank" class="social-box-btn shiny-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="https://discord.gg/e6TvwcXaQ" target="_blank" class="social-box-btn shiny-btn"><i class="fa-brands fa-discord"></i></a>
+            <a href="https://www.instagram.com/julltzy9" target="_blank" class="social-box-btn shiny-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@ytjull1250" target="_blank" class="social-box-btn shiny-btn"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@Jullyessir" target="_blank" class="social-box-btn shiny-btn"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+
+          <!-- Main Action Links -->
+          <div class="action-links-container">
+  <a href="https://discord.gg/6CQWzh2DqJ" target="_blank" class="action-link-card shiny-btn">
+    <div class="link-icon-box discord-bg">
+      <img src="Jull.gif" alt="Discord Community" class="link-icon-img">
+    </div>
+    <div class="link-text-content">
+      <div class="link-title">Discord Community</div>
+      <div class="link-desc">Join Jull Server Discussion</div>
+    </div>
+    <i class="fa-solid fa-chevron-right link-arrow"></i>
+  </a>
+</div>
+
+  <a href="https://discord.gg/yjZxzA7K2m" target="_blank" class="action-link-card shiny-btn purple-highlight">
+  <div class="link-icon-box discord-bg">
+    <img src="blacklist.png" alt="BLACKLIST DESTROYER" class="link-icon-img">
+  </div>
+  <div class="link-text-content">
+    <div class="link-title">BLACKLIST DESTROYER</div>
+    <div class="link-desc">SAMP COMUNITY</div>
+  </div>
+  <i class="fa-solid fa-chevron-right link-arrow"></i>
+</a>
+
+            <a href="https://sociabuzz.com/jull192" target="_blank" class="action-link-card shiny-btn">
+              <div class="link-icon-box sociabuzz-bg"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+              <div class="link-text-content">
+                <div class="link-title">Sociabuzz MediaShare</div>
+                <div class="link-desc">Support & Donation Link</div>
+              </div>
+              <i class="fa-solid fa-chevron-right link-arrow"></i>
+            </a>
+          </div>
+
+          <!-- Footer -->
+          <footer class="footer-section">
+            <p>© 2026 Jull</p>
+            <span>Built with ❤️ | Thank you, everyone!</span>
+          </footer>
+
+        </div>
+      </div>
+
+      <!-- PAGE 2: COMMENT SECTION -->
+      <div class="swipe-page">
+        <div class="profile-card shiny-card comment-card">
+          <div class="comment-header">
+            <h2><i class="fa-solid fa-comments"></i> Public Comments & Rating</h2>
+            <p>Tinggalkan ulasan, bintang, dan foto kamu di sini!</p>
+          </div>
+
+          <!-- Form Kirim Komentar & Rating -->
+          <form id="comment-form" class="comment-form">
+            <input type="text" id="username-input" placeholder="Username / Nama kamu..." maxlength="20" required>
+            
+            <!-- Rating Bintang -->
+            <div class="star-rating-container">
+              <span class="rating-label">Beri Rating:</span>
+              <div class="star-rating" id="star-rating">
+                <i class="fa-solid fa-star star-btn active" data-rating="1"></i>
+                <i class="fa-solid fa-star star-btn active" data-rating="2"></i>
+                <i class="fa-solid fa-star star-btn active" data-rating="3"></i>
+                <i class="fa-solid fa-star star-btn active" data-rating="4"></i>
+                <i class="fa-solid fa-star star-btn active" data-rating="5"></i>
+              </div>
+            </div>
+
+            <textarea id="comment-input" placeholder="Tulis komentar/ulasan kamu di sini..." rows="3" maxlength="200" required></textarea>
+            
+            <!-- Upload Foto dari HP -->
+            <div class="file-upload-wrapper">
+              <label for="image-input" class="file-upload-btn">
+                <i class="fa-solid fa-camera"></i> <span id="file-label-text">Unggah Foto (Opsional)</span>
+              </label>
+              <input type="file" id="image-input" accept="image/*">
+            </div>
+
+            <button type="submit" id="submit-btn" class="send-btn shiny-btn">
+              <span id="submit-text">Kirim Komentar & Rating</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <!-- List Komentar Pengunjung -->
+          <div class="comments-list" id="comments-list">
+            <div class="loading-text">Memuat komentar...</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- CUSTOM MODAL HAPUS KOMENTAR -->
+  <div id="delete-modal" class="custom-modal">
+    <div class="modal-card">
+      <img src="hapus.png" alt="Konfirmasi Hapus" class="modal-img">
+      <h3>Hapus Ulasan?</h3>
+      <p>Ulasan ini akan dihapus secara permanen.</p>
+      <div class="modal-buttons">
+        <button id="modal-cancel-btn" class="modal-btn btn-cancel">Batal</button>
+        <button id="modal-confirm-btn" class="modal-btn btn-confirm">Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+
+  <!-- JavaScript External -->
+  <script src="script.js"></script>
+</body>
+</html>
